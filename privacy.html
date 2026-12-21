@@ -83,7 +83,7 @@
         <div class="card">
             <h2>What Stays on Your Device</h2>
             <ul>
-                <li>Your Tradier API token is stored in your device&rsquo;s Keychain, on that device only (not synced).</li>
+                <li>Your Tradier API token, and the Schwab App Key, App Secret and sign-in if you use Schwab, are stored in your device&rsquo;s Keychain, on that device only (not synced).</li>
                 <li>Your list of recent symbols, bookmarks, universes and settings are stored on your device only.</li>
                 <li>Price data is kept in memory and is gone when the app quits.</li>
                 <li><strong>Export Zones</strong> copies a script to your clipboard or shares it as a file, only where you choose; Zoner sends it nowhere itself.</li>
@@ -93,8 +93,8 @@
 
         <div class="card">
             <h2>Who the App Talks To</h2>
-            <p>To show market data, the app sends requests directly from your device, with no server in between, to <strong>Tradier</strong>, for price history, quotes, and option chains (for the IV gauge&rsquo;s implied volatility), using your token.</p>
-            <p>Those requests contain the stock symbols being looked up and your token, and are governed by Tradier&rsquo;s own privacy policy. The app only reads market data; it does not place trades or access account balances or positions.</p>
+            <p>To show market data, the app sends requests directly from your device, with no server in between, to <strong>Tradier</strong>, for price history, quotes, and option chains (for the IV gauge&rsquo;s implied volatility), using your token. If you choose <strong>Schwab</strong> in Settings &rarr; Data Source, the same requests go to Schwab instead, using your own Schwab developer app; its sign-in is Schwab&rsquo;s own page, shown in the app, and nothing passes through any other server.</p>
+            <p>Those requests contain the stock symbols being looked up and your token or sign-in, and are governed by Tradier&rsquo;s (or Schwab&rsquo;s) own privacy policy. The app only reads market data; it does not place trades or access account balances or positions.</p>
         </div>
 
         <div class="card">
